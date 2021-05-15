@@ -1,1 +1,1 @@
-Getting started
+The backend service is still under development, so there's quite a bit of a set up needed to get this up and running.
