@@ -3,7 +3,7 @@ Before you continue, please note that this is still an ongoing project and no re
 # Prerequisites
 
 * Docker - There is a [docker-compose](https://github.com/fruitbraker/money-tree/blob/master/docker-compose.yml) that will run a Postgres and a pgAdmin instance in the background. 
-* IntelliJ - If you don't have it installed, you can install the [here](https://www.jetbrains.com/idea/download). Make sure you install the Kotlin module.
+* IntelliJ - If you don't have it installed, you can install the [here](https://www.jetbrains.com/idea/download). Make sure you also install the Kotlin plugin.
 * Java SDK - I have Java 11 LTS installed. For windows users, you can install it with [AdoptOpenJdk](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot). Make sure you set your JAVA_HOME environment variable. For mac and Linux users, you can use OpenJdk
 * For Windows 10 users, I highly suggest following the steps to [install the Windows Subsystem for Linux v2](https://docs.microsoft.com/en-us/windows/wsl/install-win10). This is will help setting up the frontend service easier.
 
