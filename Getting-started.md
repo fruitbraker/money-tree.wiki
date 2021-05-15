@@ -1,4 +1,4 @@
-Before you continue, please note that this is still an ongoing project and no releases have been made yet. Getting this to run is a very involved process and will require prior knowledge working with IntlliJ (Kotlin gradle projects), docker, and node (for frontend).
+Before you continue, please note that this is still an ongoing project and no releases have been made yet. Getting this to run is a very involved process and will require prior knowledge working with IntelliJ (Kotlin gradle projects), docker, and node (for frontend).
 
 # Prerequisites
 
