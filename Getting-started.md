@@ -10,3 +10,9 @@ Before you continue, please note that this is still an ongoing project and no re
 # Some nice to haves
 * Insomnia/Postman - To query with the backend service. For those who don't know, these are RESTful clients to work with API endpoints exposed by a service. You can checkout insomnia [here](https://insomnia.rest/)and postman [here](https://www.postman.com/product/rest-client/)
 * DbVisualizer - This tool is neat to see how the tables are interacting with other tables in a visual way (great for seeing the flow of foreign key constraints). You can check it out [here](https://www.dbvis.com/).
+
+# Getting this to run
+* Clone the repository
+* Have IntelliJ open `build.gradle` in the project root. Select open as project.
+* Start the docker containers
+* Press play found in MtMain.kt
