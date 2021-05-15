@@ -17,4 +17,4 @@ Before you continue, please note that this is still an ongoing project and no re
 * Start the docker containers
 * Open up PgAdmin and have it connect to the postgres database from the docker container. You might need to get the IP address found from the docker process.
 * Copy and paste the sql file in the Persist module to generate the tables in pgAdmin
-* Press play in MtMain.kt
+* Press play in MtApiMain.kt
