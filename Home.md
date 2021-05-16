@@ -6,4 +6,4 @@ Table of contents
 
 * [Getting started](https://github.com/fruitbraker/money-tree/wiki/Getting-started)
 * How to use this app
-* Architecture
+* [Architecture](https://github.com/fruitbraker/money-tree/wiki/Architecture)
